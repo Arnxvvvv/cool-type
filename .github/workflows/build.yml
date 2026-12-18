@@ -16,7 +16,7 @@ jobs:
           java-version: '21'
       - uses: subosito/flutter-action@v2
         with:
-          channel: stable
+          channel: beta
           cache: true
       - name: Configure Play Store signing (if secrets are added)
         env:
