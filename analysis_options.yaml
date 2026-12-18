@@ -1,14 +1,8 @@
 include: package:flutter_lints/flutter.yaml
 
-linter:
-  rules:
-    # Treat deprecation warnings as warnings, not errors
-    deprecated_member_use: warning
-    deprecated_member_use_from_same_package: warning
-
 analyzer:
   errors:
-    # Don't fail build on deprecated_member_use (info level in newer Flutter)
+    # Treat deprecation warnings as warnings, not errors
     deprecated_member_use: warning
     deprecated_member_use_from_same_package: warning
   exclude:
