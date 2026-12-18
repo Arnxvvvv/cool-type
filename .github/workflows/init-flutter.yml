@@ -11,16 +11,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
-
       - name: Generate Flutter Android scaffold
         run: |
           flutter create --org com.cooltype --project-name cool_type --platforms android .
           rm -f test/widget_test.dart
-
       - name: Commit and push scaffold
         run: |
           git config user.name "github-actions[bot]"
@@ -28,4 +25,3 @@ jobs:
           git add .
           git diff --staged --quiet || git commit -m "chore: initialize Cool Type Flutter scaffold"
           git push
-
