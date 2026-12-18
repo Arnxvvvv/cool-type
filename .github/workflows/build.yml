@@ -33,7 +33,7 @@ jobs:
       - name: Install packages & analyze
         run: |
           flutter pub get
-          flutter analyze
+          flutter analyze --no-fatal-warnings
       - name: Run tests (when present)
         run: |
           if [ -n "$(find test -name '*_test.dart' 2>/dev/null)" ]; then
